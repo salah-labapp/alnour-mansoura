@@ -1,6 +1,6 @@
 // خدمة العمل دون اتصال - معامل النور الطبية
-const V = 'alnour-mansoura-v1';
-const SHELL = ['./', 'index.html', 'bg.css', 'slider.css', 'slider2.css', 'manifest.webmanifest'];
+const V = 'alnour-mansoura-v2';
+const SHELL = ['./', 'index.html', 'manifest.webmanifest'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
